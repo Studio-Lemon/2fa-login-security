@@ -8,7 +8,7 @@ on:
 jobs:
   call-release:
     name: Call Plugin Release Workflow
-    uses: Studio-Lemon/workflows/.github/workflows/plugin-release.yml@main
+    uses: Studio-Lemon/workflows/.github/workflows/plugin-release.yml@v1
     with:
       plugin_name: "2fa-login-security"
       remote_host: ${{ vars.REMOTE_HOST }}

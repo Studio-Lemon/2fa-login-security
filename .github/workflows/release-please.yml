@@ -10,6 +10,6 @@ permissions:
 
 jobs:
     release-please:
-        uses: Studio-Lemon/workflows/.github/workflows/release-please.yml@main
+        uses: Studio-Lemon/workflows/.github/workflows/release-please.yml@v1
         secrets:
             release_please_token: ${{ secrets.RELEASE_PLEASE_TOKEN }}
