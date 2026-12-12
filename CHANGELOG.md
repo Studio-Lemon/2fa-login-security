@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.1.0](https://github.com/Studio-Lemon/2fa-login-security/compare/2.0.0...2.1.0) (2026-12-12)
+
+
+### ⛰️ Features
+
+* add plugin update checker workflow ([ed52d8a](https://github.com/Studio-Lemon/2fa-login-security/commit/ed52d8a044d571cb18b8aa00e3fa181655568f0a))
+
+
+### ⚙️ Miscellaneous Tasks
+
+* pin Studio-Lemon/workflows to v1 ([#8](https://github.com/Studio-Lemon/2fa-login-security/issues/8)) ([c6ec71e](https://github.com/Studio-Lemon/2fa-login-security/commit/c6ec71e9ca70e24b0c5e09a917e9a2df03dadafe))
+
 ## [2.0.0](https://github.com/Studio-Lemon/2fa-login-security/compare/2.0.0-beta.5...2.0.0) (2026-11-24)
 
 
