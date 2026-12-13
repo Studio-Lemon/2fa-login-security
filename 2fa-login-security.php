@@ -50,7 +50,7 @@ $update_checker = PucFactory::buildUpdateChecker(
 	'2fa-login-security'
 );
 
-$update_checker->setBranch('master');
+$update_checker->setBranch('main');
 $vcs_api = $update_checker->getVcsApi();
 
 /**
