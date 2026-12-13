@@ -1,5 +1,19 @@
 # Changelog
 
+## [2.1.1](https://github.com/Studio-Lemon/2fa-login-security/compare/2.1.0...2.1.1) (2026-12-13)
+
+
+### 🐛 Bug Fixes
+
+* add Update URI header to keep wordpress.org updates out (S16) ([#9](https://github.com/Studio-Lemon/2fa-login-security/issues/9)) ([ead1397](https://github.com/Studio-Lemon/2fa-login-security/commit/ead1397706c83997ba18911c76a2fb8dc25fa202))
+
+
+### ⚙️ Miscellaneous Tasks
+
+* **deps-dev:** bump the composer-minor group with 5 updates ([#12](https://github.com/Studio-Lemon/2fa-login-security/issues/12)) ([1e83889](https://github.com/Studio-Lemon/2fa-login-security/commit/1e8388974458070d1e5ef1101481ce9a5f3d55ad))
+* **deps-dev:** bump webpack ([#13](https://github.com/Studio-Lemon/2fa-login-security/issues/13)) ([172dc4d](https://github.com/Studio-Lemon/2fa-login-security/commit/172dc4d2523103194516fb56e94d43a576dcf1bb))
+* raise PHP minimum to 8.3, bump Tested up to 7.2, add Dependabot (C18, C19, C20) ([#10](https://github.com/Studio-Lemon/2fa-login-security/issues/10)) ([48b94ed](https://github.com/Studio-Lemon/2fa-login-security/commit/48b94edccbaf00b3f85f8ee007fa0b44a8c54750))
+
 ## [2.1.0](https://github.com/Studio-Lemon/2fa-login-security/compare/2.0.0...2.1.0) (2026-12-12)
 
 
