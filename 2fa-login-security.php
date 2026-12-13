@@ -8,6 +8,7 @@
  * Author URI:                  https://github.com/Studio-Lemon/2fa-login-security
  * Text Domain:                 2fa-login-security
  * Domain Path:                 /languages
+ * Update URI:                  https://github.com/Studio-Lemon/2fa-login-security
  * Requires PHP:                        8.1
  * Requires at least:               7.0
  * x-release-please-start-version
