@@ -23,7 +23,7 @@ The fork is moving away from earlier upstream integrations and bundled extras. I
 ## Requirements
 
 - WordPress 6.0+
-- PHP 8.1+
+- PHP 8.3+
 - A TOTP authenticator app such as Google Authenticator, FreeOTP, 1Password, Authy, Microsoft Authenticator, or another compatible app
 
 ## Installation

@@ -1,7 +1,7 @@
 === 2FA Login Security ===
 Contributors: 2fa-login-security
 Tags: security, login security, 2fa, two factor authentication, xml-rpc, mfa, 2 factor
-Tested up to: 7.1.2
+Tested up to: 7.2
 Stable tag: 2.1.0 // x-release-please-version
 
 
