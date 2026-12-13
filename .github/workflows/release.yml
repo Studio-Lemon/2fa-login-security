@@ -8,6 +8,9 @@ on:
 jobs:
   call-release:
     name: Call Plugin Release Workflow
+    # The shared workflow attaches the zip to the GitHub release.
+    permissions:
+      contents: write
     uses: Studio-Lemon/workflows/.github/workflows/plugin-release.yml@v1
     with:
       plugin_name: "2fa-login-security"
