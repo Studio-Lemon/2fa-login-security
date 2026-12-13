@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.1.2](https://github.com/Studio-Lemon/2fa-login-security/compare/2.1.1...2.1.2) (2026-12-13)
+
+
+### 🐛 Bug Fixes
+
+* publish as studiolemon/2fa-login-security (C9) ([#19](https://github.com/Studio-Lemon/2fa-login-security/issues/19)) ([ba9c1d2](https://github.com/Studio-Lemon/2fa-login-security/commit/ba9c1d2a96c2ba41557689552d7a5ed1ceeb1cc5))
+
+
+### ⚙️ Miscellaneous Tasks
+
+* limit GITHUB_TOKEN permissions (S12) ([#17](https://github.com/Studio-Lemon/2fa-login-security/issues/17)) ([6acc14d](https://github.com/Studio-Lemon/2fa-login-security/commit/6acc14dd7f29b6ff729d3a3e10c26c06456b3b82))
+
 ## [2.1.1](https://github.com/Studio-Lemon/2fa-login-security/compare/2.1.0...2.1.1) (2026-12-13)
 
 
