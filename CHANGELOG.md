@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.3](https://github.com/Studio-Lemon/2fa-login-security/compare/2.1.2...2.1.3) (2026-12-21)
+
+
+### ⚙️ Miscellaneous Tasks
+
+* **deps:** bump the composer-minor group with 2 updates ([#20](https://github.com/Studio-Lemon/2fa-login-security/issues/20)) ([4ba8676](https://github.com/Studio-Lemon/2fa-login-security/commit/4ba867664c99583f63b374186c127bd87a13060b))
+
 ## [2.1.2](https://github.com/Studio-Lemon/2fa-login-security/compare/2.1.1...2.1.2) (2026-12-13)
 
 
